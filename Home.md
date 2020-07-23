@@ -2,6 +2,8 @@
 
 En esta wiki encontrarás una pequeña ayuda para utilizar el entrono virtualizado de R/Rstudio. Recuerda que para acceder la primera vez tendrás que utilizar el usuario **estad** y el password **estad**.
 
+1. ¿Cómo puedo cambiar el password de usuario de mi entorno de R/Rstudio?
+
 ## ¿Cómo puedo cambiar el password de usuario de mi entorno de R/Rstudio?
 
 En primer lugar, ir al menú *Tools*-> *Shell* 
