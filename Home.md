@@ -4,4 +4,5 @@ En esta wiki encontrarás una pequeña ayuda para utilizar el entrono virtualiza
 
 * ¿Cómo puedo cambiar el password de usuario de mi enotrno de R/Rstudio?
 
-En primer lugar 
+En primer lugar, ir al menú *Tools*-> *Shell* 
+
