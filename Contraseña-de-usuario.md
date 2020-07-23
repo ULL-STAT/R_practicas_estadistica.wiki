@@ -1,4 +1,4 @@
-## ¿Cómo puedo cambiar el password de usuario de mi entorno de R/Rstudio?
+## ¿Cuál es la contraseña para entrar en mi entorno de R/Rstudio y cómo puedo cambiarla?
 
 Recuerda que para acceder la primera vez tendrás que utilizar el usuario **estad** y el password **estad**. Se recomienda cambiar esta contraseña. 
 En primer lugar, ir al menú *Tools*-> *Shell* 
