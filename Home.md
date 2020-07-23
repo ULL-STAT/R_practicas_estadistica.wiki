@@ -6,3 +6,4 @@ En esta wiki encontrarás una pequeña ayuda para utilizar el entrono virtualiza
 
 En primer lugar, ir al menú *Tools*-> *Shell* 
 
+![Shell de Linux](https://ull-stat.github.io/R_practicas_estadistica/images/shell01.png)
