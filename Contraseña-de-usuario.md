@@ -1,6 +1,6 @@
 ## ¿Cuál es la contraseña para entrar en mi entorno de R/Rstudio y cómo puedo cambiarla?
 
-Recuerda que para acceder la primera vez tendrás que utilizar el usuario **estad** y el password **estad**. Se recomienda cambiar esta contraseña. 
+Recuerda que para acceder la primera vez tendrás que utilizar el usuario **estad** y el password **estad2020**. Se recomienda cambiar esta contraseña. 
 En primer lugar, ir al menú *Tools*-> *Shell* 
 
 ![Shell de Linux](https://ull-stat.github.io/R_practicas_estadistica/images/shell01.png)
