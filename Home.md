@@ -4,4 +4,4 @@ En esta wiki encontrarás una pequeña ayuda para utilizar el entrono virtualiza
 
 1. [¿Cómo puedo cambiar el password de usuario de mi entorno de R/Rstudio?](https://github.com/ULL-STAT/R_practicas_estadistica/wiki/Cambiar-el-password-de-usuario)
 
-2. 
+2. https://github.com/ULL-STAT/R_practicas_estadistica/wiki/Descargar-archivos-en-cada-pr%C3%A1ctica
