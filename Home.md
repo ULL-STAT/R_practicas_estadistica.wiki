@@ -1,7 +1,6 @@
 # Bienvenido a la wiki de prácticas de laboratorio de Estadística (grado en Matemáticas)
 
-En esta wiki encontrarás una pequeña ayuda para utilizar el entrono virtualizado de R/Rstudio. 
+En esta wiki encontrarás una pequeña ayuda para las prácticas en aula de informática
 
-1. [¿Cuál es la contraseña para entrar en mi entorno de R/Rstudio y cómo puedo cambiarla?](https://github.com/ULL-STAT/R_practicas_estadistica/wiki/Contrase%C3%B1a-de-usuario)
+1. [¿Cómo hacer login en un ordenador de aula de informática de la ULL?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/1.-Acceder-a-un-ordenador-de-aula-de-inform%C3%A1tica-en-la-ULL) 
 
-2. [¿Cómo puedo descargar los archivos necesarios en cada práctica?](https://github.com/ULL-STAT/R_practicas_estadistica/wiki/Descargar-archivos-en-cada-pr%C3%A1ctica)
